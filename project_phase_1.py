@@ -33,7 +33,7 @@ from groq import Groq
 from transformers import pipeline
 
 # API Keys
-GROQ_API_KEY = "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"
+GROQ_API_KEY = ""
 HF_IMAGE_MODEL = "black-forest-labs/FLUX.1-dev"
 
 # Initialize Groq API client
